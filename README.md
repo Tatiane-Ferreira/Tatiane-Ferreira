@@ -1,87 +1,51 @@
-👋 Olá! Seja bem-vindo(a) ao meu GitHub!
+Olá! Eu sou a Tatiane Ferreira 👋💻
+Desenvolvedora Web | Front-end & Fullstack Júnior
+Formada no Bootcamp 1000 DEVs (SoulCode Academy, Johnson & Johnson e Hospital Israelita Albert Einstein)
+---
+🚀 Sobre Mim
+Sou Desenvolvedora Web focada na construção de interfaces responsivas, APIs REST e aplicações centradas na experiência do usuário (UX) e código limpo. Minha trajetória anterior em Gestão da Qualidade e Segurança do Trabalho traz para o desenvolvimento de software um olhar analítico, rigor com testes e conformidade, e comunicação eficaz em equipe.
 
-## 💼 Perfil profissional
+💼 Buscando oportunidades como: Desenvolvedora Web Júnior | Desenvolvedora Front-end | Desenvolvedora Fullstack Júnior (Modalidade Remota)
+📍 Localização: Salvador, Bahia, Brasil
 
-**Tecnologia | Desenvolvimento de Sistemas | Suporte Técnico | Operações | Gestão da Qualidade | Soluções Digitais**
+---
+🛠️ Stack Tecnológica
 
-Profissional com formação em Gestão da Qualidade e capacitação em programação, direcionando minha carreira para a área de Tecnologia.
 
-Tenho interesse em desenvolvimento de sistemas, suporte técnico, atendimento, operações, análise de processos, qualidade de software e soluções digitais.
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+---
 
-Busco oportunidades para aplicar meus conhecimentos, desenvolver novas habilidades e contribuir para projetos que promovam inovação, organização e eficiência.
+📂 Projetos em Destaque
 
-## ✨ Sobre mim
+Projeto	Descrição	Tecnologias
 
-Sou Tatiane Ferreira, profissional formada em Gestão da Qualidade, em transição de carreira para a área de Tecnologia.
+EnfermagemFlow	Sistema web de escala e cuidados hospitalares, com tela de login responsiva (split-screen), relógio em tempo real e validação de formulários.	`HTML5` `CSS3` `JavaScript` `TypeScript`
+Gerenciador de Contatos	API REST e interface web para cadastro, consulta e gerenciamento estruturado de contatos.	`TypeScript` `Node.js` `Express.js` `HTML5` `CSS3`
+Pokédex	Aplicação interativa que consome a PokeAPI para consulta e listagem dinâmica de Pokémon.	`HTML5` `CSS3` `TypeScript` `REST API`
+Formulário de Cadastro Inteligente	Interface com validações preventivas de dados e recursos focados em usabilidade.	`HTML5` `CSS3` `TypeScript`
 
-Estou ampliando meus conhecimentos em programação e desenvolvimento de sistemas, buscando novos desafios e oportunidades profissionais.
+Meu Portfólio	Repositório do meu portfólio profissional de desenvolvimento web.	`HTML5` `CSS3` `JavaScript`
+---
 
-🎯 Meu objetivo é unir minha experiência profissional à tecnologia para desenvolver soluções que facilitem processos e melhorem resultados.
+🎓 Formação
 
-## 🎓 Formação e capacitação
 
-- Tecnólogo em Gestão da Qualidade.
-- Formação em Segurança do Trabalho.
-- Formação em Programação pela SoulCode.
-- Bootcamp de tecnologia em parceria com Johnson & Johnson e Einstein.
+Bootcamp 1000 DEVs — Desenvolvimento Web Fullstack | SoulCode Academy (Johnson & Johnson e Hospital Israelita Albert Einstein)
+Tecnólogo em Gestão da Qualidade | Faculdade Jorge Amado
 
-## 💼 Experiência profissional
+---
+📫 Vamos nos conectar!
 
-Experiência nas áreas de Vendas e Atendimento ao Cliente, desenvolvendo habilidades de comunicação, negociação, relacionamento interpessoal e foco na satisfação do cliente.
 
-**Principais competências desenvolvidas:**
-
-- Atendimento ao cliente e suporte às necessidades dos consumidores.
-- Vendas e relacionamento comercial.
-- Comunicação clara e eficiente.
-- Identificação de necessidades e resolução de problemas.
-- Negociação e relacionamento com clientes.
-- Organização de processos e acompanhamento de demandas.
-- Foco em resultados e satisfação do cliente.
-
-## 🌟 Competências que conectam minha trajetória à Tecnologia
-
-Minha experiência em Gestão da Qualidade, Vendas e Atendimento ao Cliente, aliada à capacitação em programação, permite desenvolver uma visão integrada de processos, pessoas e soluções tecnológicas.
-
-Busco aplicar essa combinação de conhecimentos em oportunidades de Tecnologia, Desenvolvimento de Sistemas, Suporte Técnico, Atendimento, Operações e Qualidade.
-
-## 💻 Conhecimentos em tecnologia
-
-- HTML e CSS
-- JavaScript e TypeScript
-- Python
-- SQL e PostgreSQL
-- Node.js e Express.js
-- APIs REST e JSON
-- Git e GitHub
-- Fundamentos de Programação Orientada a Objetos (POO)
-
-## 🚀 Projetos
-
-### [EnfermagemFlow — Escala e Cuidados](https://github.com/VGabrielS/EnfermagemFlow-Escala-e-Cuidados)
-Projeto em equipe de um sistema de apoio à organização das atividades de enfermagem, acompanhamento de procedimentos e controle de tarefas hospitalares.
-
-### [Gerenciador de Contatos](https://github.com/Tatiane-Ferreira/gerenciador-de-contatos)
-API para gerenciamento de contatos, desenvolvida com TypeScript, Node.js e Express.
-
-### [Pokédex](https://github.com/Tatiane-Ferreira/Pokedex)
-Aplicação que utiliza a PokeAPI para consultar e favoritar Pokémon.
-
-### [Formulário de Cadastro Inteligente](https://github.com/Tatiane-Ferreira/formulario-cadastro-inteligente)
-Projeto com validações de dados e recursos para melhorar a experiência do usuário.
-
-### [Meu Portfólio](https://github.com/Tatiane-Ferreira/meu-portfolio)
-Repositório do meu portfólio e da minha apresentação profissional.
-
-## 🌱 Atualmente
-
-- Aprimorando meus conhecimentos em programação.
-- Desenvolvendo projetos práticos.
-- Aprendendo novas tecnologias.
-- Buscando oportunidades na área de Tecnologia.
-
-## 🤝 Vamos nos conectar!
-
-Estou aberta a oportunidades, parcerias e novos aprendizados.
-
-**Obrigada pela visita!** 💙
+![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)
+![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)
